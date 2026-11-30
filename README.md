@@ -77,7 +77,7 @@ through this showcase.
 ## Credits & Attribution
 
 - Original design: A Small Idea by Gireesh Kumar Reddy, adapted with permission.
-- Adaptation and management: Dilux Lane / Zyberlane.
+- Adaptation and management: Zyberlane.
 - Fonts: Cormorant Garamond and Manrope, SIL Open Font License.
 - Photography and media remain subject to their original rights; no independent clearance is claimed.
 
