@@ -8,7 +8,7 @@ Inspired by Gireesh Kumar Reddy.
 
 A digital experience adapted by Zyberlane.
 
-[Live Experience](https://bloomframe-zyberlane.vercel.app/) ·
+[Live Experience](https://bloomframe-website-zyberlane.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
 
 </div>
@@ -63,7 +63,7 @@ Fully static output.
 
 Explore the project at:
 
-[Visit Website](https://bloomframe-zyberlane.vercel.app/)
+[Visit Website](https://bloomframe-website-zyberlane.vercel.app/)
 
 ## Source Code
 
